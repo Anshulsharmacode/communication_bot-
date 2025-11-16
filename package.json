@@ -1,0 +1,19 @@
+{
+  "name": "callflow-xstate",
+  "version": "1.0.0",
+  "description": "Dynamic XState call flow generator using Ollama via LiteLLM",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.29.0",
+    "@google/generative-ai": "^0.24.1",
+    "@langchain/google-genai": "^1.0.0",
+    "axios": "^1.7.2",
+    "dotenv": "^17.2.3",
+    "langchain": "^1.0.4",
+    "xstate": "^5.10.0"
+  }
+}
